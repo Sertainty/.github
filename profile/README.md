@@ -9,7 +9,7 @@
 [![Website](https://img.shields.io/badge/Website-sertainty.com-1e2327?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.sertainty.com/)
 [![Knowledge Base](https://img.shields.io/badge/Knowledge%20Base-4f46e5?style=for-the-badge&logo=readthedocs&logoColor=white)](https://sertainty.github.io/knowledge-base/)
 
-[![November 2026](https://img.shields.io/badge/October%202026-Coming%20Soon-f59e0b?style=for-the-badge&logo=github&logoColor=white)](#coming-in-october-2026)
+[![November 2026](https://img.shields.io/badge/November%202026-Coming%20Soon-f59e0b?style=for-the-badge&logo=github&logoColor=white)](#coming-in-november-2026)
 [![Contact](https://img.shields.io/badge/Contact-Sales%20%26%20Support-0a66c2?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:sales@sertainty.com)
 
 **FIPS 140-3 validated cryptography** · wolfCrypt v5.2.1, CMVP certificate #4718
@@ -41,17 +41,17 @@ Includes core libraries, supported APIs (C and C++), API documentation, basic co
 
 ---
 
-## Coming in October 2026
+## Coming in November 2026
 
-In October the platform expands into three installation kits, available on their own or in bundles.
+In November the platform expands into three installation kits, available on their own or in bundles.
 
 ### Installation kits
 
 | Kit | What it is | For |
 | :--- | :--- | :--- |
-| **Sertainty TechHub v1.0** | No-code desktop application suite: Identity Studio, Policy Studio, Vault Explorer, Asset Browser | Business and personal users protecting files with the tools they already use |
+| **Sertainty TechHub v1.0.0** | No-code desktop application suite: Identity Studio, Policy Studio, Vault Explorer, Asset Browser | Business and personal users protecting files with the tools they already use |
 | **Sertainty Developer v5.1** | SDK: C and C++ libraries, sample code (C, C++, UXL), Sertainty Script | Developers building Sertainty protection into their own applications |
-| **Sertainty Server v5.1** | Services: Core, Data, Delegate, Utility and Workflow; Sertainty HTTP Server (encrypted Web API); SQLite or MySQL storage | Administrators running central user management, Vault auditing and automated workflows |
+| **Sertainty Server v1.0.0** | Services: Core, Data, Delegate, Utility and Workflow; Sertainty HTTP Server (encrypted Web API); SQLite or MySQL storage | Administrators running central user management, Vault auditing and automated workflows |
 
 Applications built with the SDK and the TechHub desktop app do not require a server. Server adds services at scale, such as delegates, a central audit registry, and automated workflows including chain of custody.
 
