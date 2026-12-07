@@ -44,7 +44,7 @@ Sertainty Developer v5.0 remains supported.
 | Kit | What it is | For |
 | :--- | :--- | :--- |
 | **Sertainty Tech Hub v1.0** | No-code desktop application suite: Identity Studio, Policy Studio, Vault Explorer, Asset Browser | Business and personal users protecting files with the tools they already use |
-| **Sertainty Developer v5.1** | SDK: C and C++ libraries, C# wrapper, sample code (C, C++, UXL), Sertainty Script | Developers building Sertainty protection into their own applications |
+| **Sertainty Developer v5.1** | SDK: C and C++ libraries, sample code (C, C++, UXL), Sertainty Script | Developers building Sertainty protection into their own applications |
 | **Sertainty Server v1.0** | Services: Core, Data, Delegate, Utility and Workflow; Sertainty HTTP Server (encrypted Web API); SQLite or MySQL storage | Administrators running central user management, Vault auditing and automated workflows |
 
 Applications built with the SDK and the Tech Hub desktop app do not require a server. Server adds services at scale, such as delegates, a central audit registry, and automated workflows including chain of custody.
@@ -77,7 +77,7 @@ All kits are supported by the [Knowledge Base](https://sertainty.github.io/knowl
 
 Linux support is Oracle Linux 9 and Red Hat Enterprise Linux 8.
 
-> The **C# wrapper** is included in the Developer v5.1 kit. It is not published on GitHub.
+> The **C# wrapper** is available as part of the December 2026 release.
 
 > **Note:** Sertainty v4 and all earlier releases have been sunset and are no longer supported.
 
