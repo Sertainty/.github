@@ -9,7 +9,7 @@
 [![Website](https://img.shields.io/badge/Website-sertainty.com-1e2327?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.sertainty.com/)
 [![Knowledge Base](https://img.shields.io/badge/Knowledge%20Base-4f46e5?style=for-the-badge&logo=readthedocs&logoColor=white)](https://sertainty.github.io/knowledge-base/)
 
-[![November 2026](https://img.shields.io/badge/November%202026-Coming%20Soon-f59e0b?style=for-the-badge&logo=github&logoColor=white)](#coming-in-november-2026)
+[![Current Release](https://img.shields.io/badge/Current%20Release-December%202026-238636?style=for-the-badge&logo=github&logoColor=white)](#current-release-december-2026)
 [![Contact](https://img.shields.io/badge/Contact-Sales%20%26%20Support-0a66c2?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:sales@sertainty.com)
 
 **FIPS 140-3 validated cryptography** · wolfCrypt v5.2.1, CMVP certificate #4718
@@ -28,63 +28,56 @@ UXP combines data, access policies, and user credentials into a single encrypted
 
 ---
 
-## Current release — Developer v5.0
+## Current release (December 2026)
 
-**Sertainty Developer v5.0** is available now for the developer community. It brings significant upgrades to the platform:
+The Sertainty platform is now available as three installation kits, on their own or in bundles. This release brings significant upgrades to the platform:
 
 - **Platform hardening** of the patented, proprietary technology
 - **FIPS 140-3 validated AES-256 cryptography** (wolfCrypt v5.2.1, CMVP certificate #4718), in a design resistant to quantum and AI-based attacks
 - **SDK binaries & libraries** are now third-party code-signed by a trusted CA (previously self-signed)
 - **Upgraded licensing security**
 
-Includes core libraries, supported APIs (C and C++), API documentation, basic code examples, the Sertainty Technology Guide and a bundled copy of the Knowledge Base.
-
----
-
-## Coming in November 2026
-
-In November the platform expands into three installation kits, available on their own or in bundles.
+Sertainty Developer v5.0 remains supported.
 
 ### Installation kits
 
 | Kit | What it is | For |
 | :--- | :--- | :--- |
-| **Sertainty TechHub v1.0.0** | No-code desktop application suite: Identity Studio, Policy Studio, Vault Explorer, Asset Browser | Business and personal users protecting files with the tools they already use |
+| **Sertainty Tech Hub v1.0** | No-code desktop application suite: Identity Studio, Policy Studio, Vault Explorer, Asset Browser | Business and personal users protecting files with the tools they already use |
 | **Sertainty Developer v5.1** | SDK: C and C++ libraries, sample code (C, C++, UXL), Sertainty Script | Developers building Sertainty protection into their own applications |
-| **Sertainty Server v1.0.0** | Services: Core, Data, Delegate, Utility and Workflow; Sertainty HTTP Server (encrypted Web API); SQLite or MySQL storage | Administrators running central user management, Vault auditing and automated workflows |
+| **Sertainty Server v1.0** | Services: Core, Data, Delegate, Utility and Workflow; Sertainty HTTP Server (encrypted Web API); SQLite or MySQL storage | Administrators running central user management, Vault auditing and automated workflows |
 
-Applications built with the SDK and the TechHub desktop app do not require a server. Server adds services at scale, such as delegates, a central audit registry, and automated workflows including chain of custody.
+Applications built with the SDK and the Tech Hub desktop app do not require a server. Server adds services at scale, such as delegates, a central audit registry, and automated workflows including chain of custody.
 
 ### Bundles
 
 | Bundle | Includes |
 | :--- | :--- |
-| **TechHub Enterprise** | TechHub + Server, adding Server Manager and Workflow Manager in TechHub |
+| **Tech Hub Enterprise** | Tech Hub + Server, adding Server Manager and Workflow Manager in Tech Hub |
 | **Developer + Server** | Developer + Server |
-| **Complete Suite** | TechHub + Developer + Server |
+| **Complete Suite** | Tech Hub + Developer + Server |
 
 ### Documentation
 
 | Kit | Documentation |
 | :--- | :--- |
-| TechHub | TechHub Guide, TechHub Training Guide |
+| Tech Hub | Tech Hub Guide, Tech Hub Training Guide |
 | Developer | API documentation, Sertainty Technology Guide |
 | Server | Server Reference Guide, Scripting Guide |
 
 All kits are supported by the [Knowledge Base](https://sertainty.github.io/knowledge-base/), live on GitHub since September 2026 and updated on an ongoing basis.
 
 ### Platforms
-### Platforms
 
 | | Windows 11 (x86 64-bit) | macOS (Arm64 / Apple Silicon) | Linux (x86 64-bit) |
 | :--- | :---: | :---: | :---: |
-| TechHub | ✓ | ✓ | — |
+| Tech Hub | ✓ | ✓ | — |
 | Developer | ✓ | ✓ | ✓ |
 | Server | ✓ | ✓ | ✓ |
 
 Linux support is Oracle Linux 9 and Red Hat Enterprise Linux 8.
 
-> A **C# wrapper** will be published here on GitHub with the v5.1 release.
+> A **C# wrapper** is coming soon and will be published here on GitHub.
 
 > **Note:** Sertainty v4 and all earlier releases have been sunset and are no longer supported.
 
